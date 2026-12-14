@@ -1,0 +1,15 @@
+{
+  "name": "nonogram-solver",
+  "version": "1.0.0",
+  "description": "Deterministic nonogram (picross) solver in a single TypeScript file, no dependencies",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts",
+    "example": "MAKEFUN_INPUT_DIR=examples/input MAKEFUN_OUTPUT_DIR=examples/output node main.ts && cat examples/output/heart/solution.txt"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
